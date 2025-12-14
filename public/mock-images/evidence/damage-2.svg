@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1f2937"/>
+      <stop offset="100%" style="stop-color:#374151"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg2)"/>
+  <rect x="100" y="80" width="200" height="140" rx="4" fill="#4b5563"/>
+  <path d="M120 160 Q200 100 280 160" stroke="#f59e0b" stroke-width="3" fill="none"/>
+  <path d="M140 180 L180 140 L220 170 L260 130" stroke="#ef4444" stroke-width="2" fill="none"/>
+  <circle cx="180" cy="140" r="6" fill="#ef4444"/>
+  <circle cx="220" cy="170" r="6" fill="#ef4444"/>
+  <rect x="160" y="100" width="80" height="60" rx="2" fill="none" stroke="#ef4444" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="200" y="260" font-family="sans-serif" font-size="14" fill="#9ca3af" text-anchor="middle">Damaged Contents - Close-up</text>
+</svg>
